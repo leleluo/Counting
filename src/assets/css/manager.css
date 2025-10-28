@@ -1,0 +1,125 @@
+.manager-container {
+    background-color: #f8f8ff;
+    min-height: 100vh;
+}
+
+.manager-header {
+    height: 50px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 1px 4px rgba(0, 21, 41, .08);
+}
+
+.manager-header-left {
+    /* background-color: #d3e3f1; */
+    background-color: white;
+    width: 220px;
+    height: 100%;
+    padding-left: 10px;
+    display: flex;
+    align-items: center
+}
+
+.manager-header-left img {
+    width: 30px;
+    height: 30px;
+}
+
+.manager-header-left .title {
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 10px;
+    color: #423f3f;
+}
+
+.manager-header-center {
+    flex: 1;
+    padding-left: 20px;
+}
+
+.manager-main-left {
+    width: 220px;
+    /* background-color: #d3e3f1; */
+    background-color: white;
+    min-height: calc(100vh - 60px);
+}
+
+.manager-main-right {
+    flex: 1;
+    width: 0;
+    background-color: #f8f8ff;
+    padding: 10px;
+}
+
+
+/* ElementUI */
+.el-menu {
+    border: none;
+    background-color: white;
+}
+
+.el-tooltip__trigger {
+    outline: none;
+}
+
+.el-sub-menu__title {
+    background-color: #117540 !important;
+    color: #666 !important;
+    height: 50px;
+    line-height: 50px;
+    /* background-color: #fff !important; */
+}
+
+/deep/.el-sub-menu__title:hover {
+    background-color: #F3F3F5 !important; /* 必须加上这个背景色，否则鼠标移入会出现白色 */
+    color: #3399ff;
+    /* color: white; */
+}
+
+.el-menu-item {
+    color: #000;
+    font-size: 17px;
+    height: 65px;
+    line-height: 50px;
+    /* background-color: #d3e3f1 !important; 必须加上这个背景色，否则鼠标离开会出现白色 */
+    background-color: white !important;
+}
+
+::v-deep .el-sub-menu__title {
+    font-size: 17px;  /* 设置字体大小 */
+    padding-left: 20px;  /* 与 el-menu-item 保持一致的内边距 */
+    color: black;  /* 修改颜色，确保和菜单项一致 */
+    font-weight: normal;  /* 字体加粗（如果需要） */
+    /* background-color: #d3e3f1; */
+    background-color: white;
+  }
+
+.el-menu--inline .el-menu-item {
+    background-color: #fff !important;
+}
+
+.el-menu-item.is-active {
+    color: #3399ff;
+}
+
+.el-menu-item:not(.is-active):hover {
+    color: #F3F3F5;
+}
+.el-menu-item:hover {
+    background-color: #F3F3F5 !important;
+    color: #3399ff !important;
+}
+
+/deep/.el-breadcrumb__inner {
+    color: #423f3f !important;
+}
+
+/deep/.manager-header-right span {
+    color: #423f3f;
+}
+
+th.el-table__cell {
+    background-color: #f8f8f8 !important;
+    color: #666;
+}
